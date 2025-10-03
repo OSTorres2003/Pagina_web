@@ -8,7 +8,7 @@ body {/* Cuerpo */
   flex-direction: column;
 }
 
-header {/* header */
+header {/* ENCABEZADO */
   background: linear-gradient(135deg, #ff9966, #ff5e62);
   color: #fff;
   padding: 1rem;
