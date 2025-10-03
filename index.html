@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lista de Cursos</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <h1>Lista de Cursos</h1>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+    <section class="container">
+      <!-- Filtros -->
+   <!-- Filtros -->
+<div class="filtros">
+  <input type="text" id="busqueda" placeholder="🔍 Buscar curso..."/>
+  <select id="nivel">
+    <option value="Todos">Todos los niveles</option>
+    <option value="Novato">Novato</option>
+    <option value="Aprendiz">Aprendiz</option>
+    <option value="Conocedor">Conocedor</option>
+  </select>
+</div>
+
+
+      <!-- Contador -->
+      <p id="contador"></p>
+
+      <!-- Contenedor dinámico de cursos -->
+      <div id="cursos-container" class="grid"></div>
+
+      
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Prueba QBIT - Oscar Samuel Gramajo</p>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
